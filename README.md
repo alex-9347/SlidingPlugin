@@ -18,22 +18,14 @@ Ideal for minigame, parkour and shooter-style servers. Put the JAR in your `plug
 
 ## Videos
 
-The videos play directly on GitHub. If a video does not load on your device, click the link under it to open the file.
-
 ### Normal slide
 
-<video controls src="videos/slide-normal.mp4"></video>
-
-[Open the file](videos/slide-normal.mp4)
+![Normal slide](videos/slide-normal.gif)
 
 ### Sprint-jump & slide
 
-<video controls src="videos/sprint-jump-slide.mp4"></video>
-
-[Open the file](videos/sprint-jump-slide.mp4)
+![Sprint-jump & slide](videos/sprint-jump-slide.gif)
 
 ### Slide in F5 (third person)
 
-<video controls src="videos/slide-third-person.mp4"></video>
-
-[Open the file](videos/slide-third-person.mp4)
+![Slide in F5](videos/slide-third-person.gif)
