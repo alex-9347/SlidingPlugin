@@ -1,0 +1,14 @@
+# Gradle
+.gradle/
+build/
+
+# Test server
+run/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
