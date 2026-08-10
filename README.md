@@ -2,14 +2,6 @@
 
 Slide through Minecraft like in shooters: sprint, press Shift, and glide across the ground with momentum.
 
-## Videos
-
-| Video | Content |
-|---|---|
-| [Sprint-Jump & Slide](videos/sprint-jump-slide.mp4) | Sprinting, jumping, sliding on landing |
-| [Normal Slide](videos/slide-normal.mp4) | Run up, press Shift, roll out |
-| [Slide in F5](videos/slide-third-person.mp4) | The same in third-person view (F5) |
-
 ## How to slide
 
 1. Sprint
@@ -28,12 +20,16 @@ Slide through Minecraft like in shooters: sprint, press Shift, and glide across 
 
 Ideal for minigame, parkour and shooter-style servers. Put the JAR in your `plugins/` folder and restart. No configuration needed — the slide physics are tuned to feel good out of the box.
 
-## Adding the videos
+## Videos
 
-Place the three videos as `mp4` in the `videos/` folder:
+### Normal slide
 
-- `videos/sprint-jump-slide.mp4`
-- `videos/slide-normal.mp4`
-- `videos/slide-third-person.mp4`
+<video controls src="videos/slide-normal.mp4"></video>
 
-The table above links to them automatically.
+### Sprint-jump & slide
+
+<video controls src="videos/sprint-jump-slide.mp4"></video>
+
+### Slide in F5 (third person)
+
+<video controls src="videos/slide-third-person.mp4"></video>
